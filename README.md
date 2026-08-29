@@ -1,6 +1,6 @@
 # Excerra
 
-**PDF Mind Mapper** — Read, highlight, connect ideas, and export your notes as mind maps.
+Read, highlight, connect ideas, and export your notes as mind maps.
 
 ## Features
 
